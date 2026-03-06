@@ -62,7 +62,22 @@ socketio_chatApp
 │   └── App.jsx
 │
 └── backend
+    │
+    ├── config
+    │   └── env.js
+    │
+    ├── controllers
+    │   └── messageController.js
+    │
+    ├── routes
+    │   └── messageRoutes.js
+    │
+    ├── sockets
+    │   └── socketHandler.js
+    │
     └── server.js
+
+    
 ```
 
 ---
@@ -90,24 +105,6 @@ Socket.IO Server (Node.js)
    │ broadcast.emit("chatMessage")
    ▼
 All Connected Clients
-```
-
----
-
-# 🖼 Screenshots
-
-### Chat Interface
-
-Add your UI screenshot here:
-
-```
-screenshots/chat.png
-```
-
-Example:
-
-```
-![Chat UI](./screenshots/chat.png)
 ```
 
 ---
@@ -190,7 +187,7 @@ https://medium.com/p/cbf91fe1ee07?postPublishedType=initial
 
 **Prajjal Dhar**
 
-MERN Stack Developer
+MERN Stack Developer 
 Interested in **Real-Time Systems, DevRel, and Developer Tools**
 
 GitHub:
